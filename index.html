@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эко-Мэр | Обучающая экологическая игра</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌱</text></svg>">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#home" class="logo">
+                    <div class="logo-icon">🌱</div>
+                    <span class="logo-text">Эко<span>-</span>Мэр</span>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Главная</a></li>
+                    <li><a href="#about" class="nav-link">Об игре</a></li>
+                    <li><a href="#features" class="nav-link">Возможности</a></li>
+                    <li><a href="#guide" class="nav-link">Эко-справочник</a></li>
+                    <li><a href="#game" class="nav-link">Начать игру</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button class="btn btn-secondary" id="loginBtn">
+                        <i class="fas fa-user"></i> Войти
+                    </button>
+                    <button class="btn btn-primary" id="playBtn">
+                        <i class="fas fa-play"></i> Играть
+                    </button>
+                </div>
+                
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <main id="home">
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">Стань мэром города мечты!</h1>
+                        <p class="hero-subtitle">Спаси планету, начиная с одного города</p>
+                        <p class="hero-description">
+                            Обучающая стратегия для школьников. Принимай важные решения, 
+                            развивай город и изучай экологию через увлекательную игру!
+                        </p>
+                        <div class="hero-actions">
+                            <button class="btn btn-large btn-accent" id="startGameBtn">
+                                <i class="fas fa-gamepad"></i> Начать игру
+                            </button>
+                            <button class="btn btn-large btn-outline" id="learnMoreBtn">
+                                <i class="fas fa-book"></i> Узнать больше
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="city-preview">
+                            <div class="building b1"><i class="fas fa-industry"></i></div>
+                            <div class="building b2"><i class="fas fa-home"></i></div>
+                            <div class="building b3"><i class="fas fa-solar-panel"></i></div>
+                            <div class="building b4"><i class="fas fa-tree"></i></div>
+                            <div class="park"></div>
+                            <div class="road"></div>
+                            <div class="sun"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Преимущества -->
+        <section class="features" id="features">
+            <div class="container">
+                <h2 class="section-title">Почему стоит играть?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Учись играя</h3>
+                        <p>Сложные экологические концепции становятся понятными через геймификацию</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3>Принимай решения</h3>
+                        <p>Каждый твой выбор влияет на экологию и развитие виртуального города</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Следи за результатами</h3>
+                        <p>Детальные эко-отчёты показывают последствия твоих решений</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Стань эко-героем</h3>
+                        <p>Зарабатывай достижения и соревнуйся с другими игроками</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- О игре -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section-title">Как это работает?</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Ты — мэр виртуального города</h3>
+                        <p>Твоя задача — развивать город, балансируя между экономическим ростом и экологической устойчивостью.</p>
+                        
+                        <div class="game-steps">
+                            <div class="step">
+                                <span class="step-number">1</span>
+                                <div class="step-content">
+                                    <h4>Строй и развивай</h4>
+                                    <p>Выбирай какие здания строить: заводы, электростанции, парки или очистные сооружения</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">2</span>
+                                <div class="step-content">
+                                    <h4>Принимай решения</h4>
+                                    <p>Решай экологические дилеммы: дешёвое загрязняющее производство или дорогая чистая технология?</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">3</span>
+                                <div class="step-content">
+                                    <h4>Получай отчёты</h4>
+                                    <p>Анализируй эко-отчёты, которые показывают влияние твоих решений на город</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">4</span>
+                                <div class="step-content">
+                                    <h4>Улучшай результат</h4>
+                                    <p>Используй полученные знания, чтобы сделать город ещё лучше в следующем раунде</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual">
+                        <div class="game-preview">
+                            <div class="preview-header">
+                                <span>Город: Экоград</span>
+                                <span>Год: 1</span>
+                            </div>
+                            <div class="preview-grid">
+                                <div class="preview-cell factory"><i class="fas fa-industry"></i></div>
+                                <div class="preview-cell house"><i class="fas fa-home"></i></div>
+                                <div class="preview-cell park"><i class="fas fa-tree"></i></div>
+                                <div class="preview-cell power"><i class="fas fa-bolt"></i></div>
+                                <div class="preview-cell empty"></div>
+                                <div class="preview-cell road"><i class="fas fa-road"></i></div>
+                            </div>
+                            <div class="preview-stats">
+                                <div class="stat">
+                                    <i class="fas fa-wind"></i>
+                                    <span>Воздух: 75%</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-tint"></i>
+                                    <span>Вода: 82%</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-leaf"></i>
+                                    <span>Эко-балл: 68</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Эко-справочник -->
+        <section class="guide" id="guide">
+            <div class="container">
+                <h2 class="section-title">Эко-справочник</h2>
+                <p class="section-subtitle">Основные понятия экологии и устойчивого развития</p>
+                
+                <div class="guide-cards" id="guideCards">
+                    <!-- Карточки будут добавлены через JS -->
+                </div>
+                
+                <div class="guide-actions">
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Игровой демо -->
+        <section class="game-demo" id="game">
+            <div class="container">
+                <h2 class="section-title">Попробуй демо-версию</h2>
+                <p class="section-subtitle">Прими первое решение как мэр города</p>
+                
+                <div class="demo-container">
+                    <div class="demo-game" id="demoGame">
+                        <!-- Игровая демо будет загружена здесь -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Эко-Мэр</h3>
+                    <p>Образовательная платформа по экологии для школьников и их преподавателей</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Разделы</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#about">Об игре</a></li>
+                        <li><a href="#features">Возможности</a></li>
+                        <li><a href="#guide">Эко-справочник</a></li>
+                        <li><a href="#game">Играть</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                </div>
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-envelope"></i> psrkk647@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +7 (910) 860-99-62</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Москва</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Эко-Мэр. Образовательный проект по экологии.</p>
+                <p>Все материалы предназначены для образовательных целей.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальные окна -->
+    <div class="modal" id="gameModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Эко-Мэр: Управление городом</h2>
+                <button class="modal-close" id="closeGameModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="game-full" id="fullGame">
+                    <!-- Полная версия игры будет здесь -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Вход в систему</h2>
+                <button class="modal-close" id="closeLoginModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="username">Имя пользователя:</label>
+                        <input type="text" id="username" placeholder="Введите имя" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="age">Ваш возраст:</label>
+                        <select id="age" required>
+                            <option value="">Выберите возраст</option>
+                            <option value="6">6 лет</option>
+                            <option value="7">7 лет</option>
+                            <option value="8">8 лет</option>
+                            <option value="9">9 лет</option>
+                            <option value="10">10 лет</option>
+                            <option value="11">11 лет</option>
+                            <option value="12">12 лет</option>
+                            <option value="13">13 лет</option>
+                            <option value="14">14 лет</option>
+                            <option value="15">15 лет</option>
+                            <option value="16">16 лет</option>
+							<option value="17">17 лет</option>
+                            <option value="18">18 лет и больше</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fas fa-sign-in-alt"></i> Начать игру
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
